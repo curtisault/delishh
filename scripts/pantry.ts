@@ -118,6 +118,7 @@ export const PANTRY: Record<string, Purchase> = {
   "very ripe bananas — 1¼ cups mashed": { aisle: "produce", buyAs: "bananas" },
   "white onion": { aisle: "produce", buyAs: "white onions" },
   "yellow onion": { aisle: "produce", buyAs: "yellow onions" },
+  "brown onion": { aisle: "produce", buyAs: "yellow onions" },
   "yellow onions": { aisle: "produce" },
 
   // --- meat ----------------------------------------------------------------
@@ -153,6 +154,9 @@ export const PANTRY: Record<string, Purchase> = {
   "whole milk or cream": { aisle: "dairy", buyAs: "whole milk", breaks: DAIRY },
   "cream cheese": { aisle: "dairy", breaks: DAIRY },
   "cottage cheese": { aisle: "dairy", breaks: DAIRY },
+  "low-fat cottage cheese": { aisle: "dairy", breaks: DAIRY },
+  "low-fat Greek yoghurt": { aisle: "dairy", breaks: DAIRY },
+  "light mozzarella": { aisle: "dairy", breaks: DAIRY },
   "fat-free cottage cheese": { aisle: "dairy", breaks: DAIRY },
   "1% milk": { aisle: "dairy", breaks: DAIRY },
   "light butter": { aisle: "dairy", breaks: DAIRY },
@@ -294,6 +298,8 @@ export const PANTRY: Record<string, Purchase> = {
   // --- baking --------------------------------------------------------------
   "masa harina": { aisle: "baking" },
   "flour": { aisle: "baking", buyAs: "all-purpose flour", breaks: GLUTEN },
+  "self-raising flour": { aisle: "baking", breaks: GLUTEN },
+  "nutritional yeast": { aisle: "baking" },
   "all-purpose flour": { aisle: "baking", breaks: GLUTEN },
   "cornmeal": { aisle: "baking" },
   "fine yellow cornmeal — for the snap": {
