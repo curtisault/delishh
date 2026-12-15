@@ -68,10 +68,11 @@ gauges:
    cue: SMOOTH, NO STREAKS OF CREAM CHEESE
 
 5. Lay the butter pats over the bottom of the dish. Add half the
-   spaghetti, spread the cheese mixture over it, cover with the rest
-   of the spaghetti, and spoon all of the meat sauce over the top. To
-   freeze, wrap it here and keep the cheddar back.
-   cue: BUTTER · PASTA · CHEESE · PASTA · SAUCE
+   spaghetti, spread half the cheese mixture over it, and spoon half
+   the meat sauce over that. Repeat with the rest of the spaghetti,
+   the cheese mixture and the sauce. To freeze, wrap it here and keep
+   the cheddar back.
+   cue: BUTTER · PASTA · CHEESE · SAUCE · PASTA · CHEESE · SAUCE
 
 6. Bake uncovered.
    cue: 30 MIN · UNCOVERED, HOT THROUGH
