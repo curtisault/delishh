@@ -87,6 +87,7 @@ export const PANTRY: Record<string, Purchase> = {
   "carrots": { aisle: "produce" },
   "carrot": { aisle: "produce", buyAs: "carrots" },
   "ribs celery": { aisle: "produce", buyAs: "celery" },
+  "rib celery": { aisle: "produce", buyAs: "celery" },
   "chopped parsley": { aisle: "produce", buyAs: "parsley" },
   "cilantro": { aisle: "produce" },
   "cilantro — at serving only": { aisle: "produce", buyAs: "cilantro" },
@@ -96,6 +97,8 @@ export const PANTRY: Record<string, Purchase> = {
   "garlic": { aisle: "produce" },
   "garlic clove": { aisle: "produce", buyAs: "garlic" },
   "fresh ginger": { aisle: "produce" },
+  "thumb fresh ginger": { aisle: "produce", buyAs: "fresh ginger" },
+  "handfuls spinach": { aisle: "produce", buyAs: "spinach" },
   "Napa cabbage": { aisle: "produce" },
   "green bell pepper": { aisle: "produce", buyAs: "green bell peppers" },
   "red bell pepper": { aisle: "produce", buyAs: "red bell peppers" },
@@ -209,6 +212,7 @@ export const PANTRY: Record<string, Purchase> = {
   "butter crackers": { aisle: "dry-goods", breaks: GLUTEN },
   "stout": { aisle: "dry-goods" },
   "lasagna noodles": { aisle: "dry-goods", breaks: GLUTEN },
+  "red lentils": { aisle: "dry-goods" },
   "long-grain white rice — white only; see Watchpoints": {
     aisle: "dry-goods",
     buyAs: "long-grain white rice",
@@ -232,6 +236,9 @@ export const PANTRY: Record<string, Purchase> = {
   "pinto or kidney beans": { aisle: "canned", buyAs: "canned pinto beans" },
   "pinto beans": { aisle: "canned", buyAs: "canned pinto beans" },
   "can crushed tomatoes": { aisle: "canned", buyAs: "canned crushed tomatoes" },
+  "crushed tomatoes": { aisle: "canned", buyAs: "canned crushed tomatoes" },
+  "vegetable broth": { aisle: "canned" },
+  "coconut milk": { aisle: "canned" },
   "can whole peeled tomatoes": {
     aisle: "canned",
     buyAs: "canned whole peeled tomatoes",
@@ -274,6 +281,7 @@ export const PANTRY: Record<string, Purchase> = {
   "nutmeg": { aisle: "spices" },
   "red pepper flakes": { aisle: "spices" },
   "smoked paprika": { aisle: "spices" },
+  "paprika": { aisle: "spices" },
   "sesame seeds": { aisle: "spices" },
 
   // --- baking --------------------------------------------------------------
@@ -307,6 +315,7 @@ export const PANTRY: Record<string, Purchase> = {
   "Worcestershire sauce": { aisle: "condiments" },
   "neutral oil": { aisle: "condiments" },
   "corn oil or neutral oil": { aisle: "condiments", buyAs: "neutral oil" },
+  "neutral oil or olive oil": { aisle: "condiments", buyAs: "neutral oil" },
   "lard or neutral oil": { aisle: "condiments", buyAs: "neutral oil", breaks: FLESH },
   "corn oil plus butter": { aisle: "condiments", breaks: DAIRY },
   "olive oil": { aisle: "condiments" },
